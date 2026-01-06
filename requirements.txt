@@ -1,0 +1,11 @@
+matplotlib
+imgaug
+distinctipy
+numpy
+tensorflow
+pillow
+plantcv
+rembg
+shutils
+flake8
+scikit-learn
